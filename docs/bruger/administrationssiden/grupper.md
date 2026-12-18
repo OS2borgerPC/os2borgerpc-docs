@@ -23,10 +23,10 @@ Eksempel: Der står en computer på biblioteket og en anden i borgerservice, som
 
 Når man klikker på **Grupper** i venstremenuen får man vist en liste over grupper, der er på det site man er på. 
 
-Til højre for gruppelisten vises detaljer for en enkelt gruppe. Du ser ser gruppens navn og beskrivelse samt hvilke computere, der er med i gruppen. Du ser også hvilke ansvarspersoner der er valgt for gruppen.
-Ansvarspersoner modtage eventuelle email-advarsler eller notifikationer relateret til computerne i gruppen i stedet for de modtagere, som er valgt på de relevante sikkerhedsregler eller offline-regler.  
+Til højre for gruppelisten vises detaljer for en enkelt gruppe. Du ser gruppens navn og beskrivelse samt hvilke computere, der er med i gruppen. Du ser også hvilke ansvarspersoner der er valgt for gruppen.
+Ansvarspersoner modtager eventuelle email-advarsler eller notifikationer relateret til computerne i gruppen i stedet for de modtagere, som er valgt på de relevante sikkerhedsregler eller offline-regler.  
 
-Herfra kan du ændre gruppens navn og beskrivelse, samt tilføje eller fjerne computere og ansvarspersoner fra gruppen. Ændringer foretaget på siden træder ikke i kræft før du klikker på **Gem ændringer** i bunden af skærmbilledet.
+Herfra kan du ændre gruppens navn og beskrivelse, samt tilføje eller fjerne computere og ansvarspersoner fra gruppen. Ændringer foretaget på siden træder ikke i kraft før du klikker på **Gem ændringer** i bunden af skærmbilledet.
 
 Hvis ikke der er oprettet nogen grupper for det site man er under, vises information omkring hvordan man opretter en gruppe i stedet.
 
@@ -37,20 +37,21 @@ Via fanen **Tilknyttede Scripts** kan du knytte scripts til gruppen.
 
 Tryk på input-feltet **Tilføj script** og søg efter det script, som du gerne vil tilknytte til gruppen. Klik på scriptet og det vil blive tilføjet som tilknyttet script.
 
-Husk at trykke **Rediger** for at angive parameterværdier til scriptet.
+Husk at trykke **Rediger** for at angive parameterværdier til scriptet, og **Gem ændringer** for at gemme tilføjelser og fjernelser.
 
 Sådan virker tilknyttede scripts:
 - Når en computer tilføjes til en gruppe, bliver alle tilknyttede scripts automatisk kørt på den computer. 
-- Når man tilknytter et nyt script til en gruppe, køres det automatisk på gruppens computere. 
-- Redigering af parametrene for et tilknyttet script medfører at scriptet genkøres på alle computere i gruppen, hvis *Genkør automatisk tilknyttede scripts når I opdaterer deres inputparametre* er valgt under Site-indstillinger. 
+- Når man tilknytter et nyt script til en gruppe, køres de automatisk på gruppens computere. 
+- Redigering af parametrene for et tilknyttet script medfører kun, at scriptet genkøres på alle computere i gruppen, hvis *Genkør automatisk tilknyttede scripts når I opdaterer deres inputparametre* er valgt under Site-indstillinger. 
+- Et tilknyttet script, der kræver inputparametre, kan ikke tilknyttes med tomme parametre. Klik på **Rediger** for at udfylde dem, før du gemmer.
 - Hvis man fjerner et tilknyttet script fra en gruppe, medfører det IKKE at scriptets effekt fjernes fra computerne i gruppen.
 - Tilknyttede scripts bliver kørt i den rækkefælge de er blevet tilføjet i. Dvs. de køres ovenfra og ned.
 
 ### Bemærkning ifht. tænd/Sluk tidsplaner
-Hvis en gruppe bruges ifht. tænd/sluk tidsplan, sker der et tjek hver gang du tilføjer en ny computer. Systemet undersøger om computeren allerede er tilknyttet gruppe med tænd/sluk tidsplan. Hvis det er tilfældet bliver computeren afvist. En computer må kun være knyttet til en tidsplan ad gangen. 
+Hvis en gruppe bruges ifht. tænd/sluk tidsplan, sker der et tjek hver gang du tilføjer en ny computer. Systemet undersøger om computeren allerede er tilknyttet gruppe med tænd/sluk tidsplan. Hvis det er tilfældet bliver computeren afvist. En computer må kun være knyttet til en tidsplan ad gangen. Hvis en eller flere computere afvises, fordi de allerede er knyttet til en anden tidsplan via en anden gruppe, bliver de gyldige computere stadig tilføjet, og siden informerer dig om, hvilke computere der blev afvist, og hvorfor.
 
 ### Konfigurationer 
-Konfigurationer kan også sættes på Gruppe-niveau. [Læs om konfigurationer her](https://os2borgerpc.github.io/os2borgerpc-docs/docs/administrationssiden/konfigurationer.html).
+Konfigurationer kan også sættes på Gruppe-niveau. [Læs om konfigurationer her](https://os2borgerpc.github.io/os2borgerpc-docs/docs/bruger/administrationssiden/konfigurationer.html).
 
 
 Bemærk, at medlemskab af grupper kan have indflydelse på computerens konfiguration.

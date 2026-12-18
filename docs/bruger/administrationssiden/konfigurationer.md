@@ -37,7 +37,7 @@ Som standard er OS2BorgerPC og OS2BorgerPC Kiosk installationer sat op til autom
 
 Den aktuelt installerede version af OS2BorgerPC-client på en enhed kan findes under nøglen **_os2borgerpc.client_version**.
 
-![Installeret version af os2borgerpc-client](https://github.com/user-attachments/assets/34215b53-fbab-4de0-9644-bf2a4c49b772)
+![Installeret version af os2borgerpc-client](/assets/images/configurations-0.png)
 
 *Installeret version af os2borgerpc-client*
 
@@ -53,8 +53,8 @@ Denne indstilling kan angives på følgende niveauer:
 
 Konfigurationerne prioriteres i nævnte rækkefølge.
 
-![Ønsket version af os2borgerpc-client](https://github.com/user-attachments/assets/20dba683-19e7-4565-a46f-5f63d3431f2f)
+![Ønsket version af os2borgerpc-client](/assets/images/configurations-1.png)
 
-*Ønsket version af os2borgerpc-client*
+*Bemærk at den ønskede værdi er angivet i et navn uden en forankommende `_` tegn, fordi det er en værdi som adminsitet udsender til computeren.*
 
 Hvis denne konfiguration ikke er angivet, vil systemet automatisk tjekke for opdateringer som beskrevet ovenfor.

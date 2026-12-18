@@ -10,13 +10,15 @@ Computerne slukkes ikke helt men går i en dvaletilstand, hvor deres strømforbr
 
 En computer vil til enhver tid kunne tændes manuelt, hvis den ved en fejl er blevet lukket ned af tidsplanen.
 
+![skærmbillede](/assets/images/taend_sluk-0.png)
+
 ## Opret en tænd/sluk tidsplan
 Klik på tænd/sluk tidsplan i venstremenuen
 
 ### Status, navn og dvaletilstand
 
 
-XX indsæt billede
+![skærmbillede](/assets/images/taend_sluk-1.png)
 
 Øverst til venstre på siden vælges tidsplanens **status**, dens **navn** og **dvaletilstand**, som skal anvendes, når computerne slukker. 
 
@@ -25,15 +27,13 @@ XX indsæt billede
 - Tidsplanens **navn** er valgfrit. Man kan godt lave flere tidsplaner med samme navn,
 men det anbefaler vi ikke, da det gør det sværere at holde styr på tidsplanerne.
 
-- Som standard vil en ny tidsplan have **dvaletilstanden Off**. Klik på spørgsmålstegnet for at få information om den valgte dvaletilstand. Læs om XXinformation om dvaletilstandeXX.
+- Som standard vil en ny tidsplan have **dvaletilstanden Off**. Klik på spørgsmålstegnet for at få information om den valgte dvaletilstand. Læs om [dvaletilstande](#dvaletilstande).
 
-XX indsæt billede
-XX Indsæt billede
 
 ### Ugeplan
 Nederst til venstre indstilles tidsplanens faste ugeplan:
 
-XX Indsæt billede
+![billede](/assets/images/taend_sluk-2.png)
 
 For hver ugedag vælger man, tænd- og sluk-tidspunkter eller om computeren skal være slukket hele dagen.
 
@@ -55,22 +55,21 @@ inden da, vil den vågne efter tidsplanen.
 
 ### Lukkedage og ændrede åbningstider
 
-XX Indsæt billede xx 
+![billede](/assets/images/taend_sluk-3.png)
 Der findes to typer undtagelser: **Lukkedage** og **ændrede åbningstider**. 
 
 - En undtagelse med lukkedage er en dato eller periode, hvor der er konstant lukket. 
 - En undtagelse med ændrede åbningstider er en dato eller periode med ændrede tænd- og sluk-tidspunkter.
 
-En undtagelse gemmes med et navn og kan knyttes til flere tidsplaner.
+En undtagelse gemmes med et navn og kan knyttes til flere tidsplaner. Undtagelser, der overlapper hinanden på samme tidsplan, afvises ved gem; gyldige undtagelser bliver stadig tilføjet, og siden forklarer hvorfor. Ændrer man en undtagelse, der bruges af en eller flere tidsplaner, bliver de tidsplaner også opdateret.
 Opretter man f. eks. en lukkedags-undtagelse, der hedder "Påskeferie 2025" kan den tilknyttes alle de tidsplaner, hvor påskelukning er relevant.
 
-{: .note }
-Husk at trykke **Gem ændringer** inden du navigerer væk fra en tidsplan eller en undtagelse. Ellers bliver dine ændringer ikke gemt!
+**Husk at trykke Gem ændringer** inden du navigerer væk fra en tidsplan eller en undtagelse. Ellers bliver dine ændringer ikke gemt!
 
 ### Tilknyttede grupper
-XX Billede
+![billede](/assets/images/taend_sluk-4.png)
 Nederst til højre på siden kan man knytte grupper til tidsplanen. Kun grupper kan knyttes til en tidsplan - ikke enkelt-computere.
-Man kan godtt tilføje flere grupper til en tidsplan, men de må ikke indeholde de samme computere. Så får man en fejl, da en computer ikke kan være underlagt flere tidsplaner. Det giver ikke giver mening.
+Man kan godt tilføje flere grupper til en tidsplan, men de må ikke indeholde de samme computere. Så får man en fejl, da en computer ikke kan være underlagt flere tidsplaner. Gyldige grupper bliver stadig tilføjet, og siden informerer om, hvilke grupper der blev afvist, og hvorfor.
 
 
 ## Dvaletilstande
@@ -82,7 +81,7 @@ I rækkefølge fra mest strømbesparende til mindst strømbesparende er de mulig
 4. **Standby** sætter systemet på standby - hvilket ikke er det samme som
 hviletilstand - og Standby sparer mindst strøm, men stadig en del i forhold til den fuldt tændte version.
 
-Den primære grund til at vi inkluderer de re valgmuligheder er, at visse typer hardware ikke understøtter **Off**," som er den tilstand, der sparer mest strøm.
+Den primære grund til at vi inkluderer de fire valgmuligheder er, at visse typer hardware ikke understøtter **Off**," som er den tilstand, der sparer mest strøm.
 
 
 ## Manuel opstart efter sluk-tidspunktet
@@ -116,7 +115,7 @@ modtage en ny/opdateret tidsplan, mens den er slukket eller i dvale.
 ## Troubleshooting
 
 #### Kun grupper kan tilmeldes tænd/sluk tidsplan - ikke computere
-Man tilmelder grupper til tænd/sluk tidsplan - ikke computere.  til en tidsplan. En computer skal derfor være tilmeldt en gruppe for at kunne blive tilmeldt en tidsplan. 
+Man tilmelder grupper til tænd/sluk tidsplan - ikke computere. En computer skal derfor være tilmeldt en gruppe for at kunne blive tilmeldt en tidsplan. 
 
 #### En gruppe kan kun være medlem af én tidsplan. 
 Hvis en gruppe, der er medlem af tidsplan ”A,” tilføjes til tidsplan ”B,” vil den samtidig blive slettet fra tidsplan ”A,” når man gemmer ændringer.
@@ -135,7 +134,7 @@ Hvis en tidsplan ikke har nogen tilknyttede grupper eller er sat til inaktiv, vi
 #### Hvis strømmen går eller computeren slukkes på knappen
 - Hvis en computer slukkes på knappen, eller strømmen går, mens den er vågen, vil den ikke vågne igen efter tidsplanen, og man vil være nødt til at tænde den manuelt. Så snart computeren er blevet tændt manuelt, vil den igen begynde at følge tidsplanen.
 
-- BIOS kon ofte indstilles til at XXtænde maskinen igen efter strømafbrydelserXX. Det er smart.
+- BIOS kan ofte indstilles til at tænde maskinen igen efter strømafbrydelser (se afsnittet "BIOS - Automatisk opstart efter strømafbrydelse"). Det er smart.
 
 - En strømafbrydelse, mens computeren "sover", betyder ikke noget. Computeren vil stadig vågne op ifølge tidsplanen.
 - Hvis en computer slukkes via menuen eller via et script, vil den også stadig vågne efter tidsplanen.
@@ -144,7 +143,7 @@ Hvis en tidsplan ikke har nogen tilknyttede grupper eller er sat til inaktiv, vi
 Hvis BIOS er indstillet til at tænde computeren på et bestemt tidspunkt, samtidig med at der anvendes en tidsplan, vil computeren lukke ned efter tidsplanen, men tænde på det tidspunkt, der er indstillet i BIOS. 
 
 I denne situation vil computeren altså ikke følge tidsplanens tænd-tidspunkter. Dette skyldes, at det generelt ikke er muligt at
-modicere BIOS fra styresystemet, så tidsplanen kan ikke overskrive
+modificere BIOS fra styresystemet, så tidsplanen kan ikke overskrive
 BIOS-indstillingen. Man vil således være nødt til manuelt at gå ind i BIOS og slå den planlagte opstart fra, hvis computeren skal følge tidsplanens tænd-tidspunkter.
 
 BIOS er dog som udgangspunkt ikke indstillet til at tænde computeren, så dette er kun et potentielt problem, hvis man tidligere har slået indstillingen til.
